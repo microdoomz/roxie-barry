@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sand-50: #fdfaf6;
+  --color-sand-100: #f7f1e6;
+  --color-sand-200: #ece1cc;
+  --color-sand-300: #dcc8a8;
+  --color-sand-400: #c9aa82;
+  --color-sand-500: #b99262;
+  --color-sand-600: #a77d50;
+  --color-sand-700: #8b6441;
+  --color-sand-800: #74533a;
+  --color-sand-900: #5f4532;
+
+  --color-olive-50: #f5f7f3;
+  --color-olive-100: #e7ece2;
+  --color-olive-200: #cfdac4;
+  --color-olive-300: #b0c2a0;
+  --color-olive-400: #91a77d;
+  --color-olive-500: #758e5f;
+  --color-olive-600: #5b7049;
+  --color-olive-700: #495a3d;
+  --color-olive-800: #3b4933;
+  --color-olive-900: #313d2b;
+
+  --color-espresso-950: #1b1613;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-sand-50 text-espresso-950 font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-normal;
+  }
+}
